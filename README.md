@@ -26,7 +26,7 @@ cp -R odoo-cicd-github-actions/lessons/04-first-container/my-odoo-app ~/my-odoo-
 
 | # | الدرس | الفيديو | الملفات |
 |---|---|---|---|
-| 1 | [يوم كارثي في Odoo من غير CI/CD](https://havari.me/courses/odoo-cicd-github-actions/09/) | [YouTube](https://youtu.be/aGscL_nRSSk) | — |
+| 1 | [يوم كارثي في Odoo من غير CI/CD](https://havari.me/courses/odoo-cicd-github-actions/9/) | [YouTube](https://youtu.be/aGscL_nRSSk) | — |
 | 2 | [الصورة الكبيرة: 3 أماكن ومجلدين](https://havari.me/courses/odoo-cicd-github-actions/10/) | [YouTube](https://youtu.be/UdOHloXCuKg) | — |
 | 3 | [«الواحة للتجارة»: المهمة اللي هتسلّمها](https://havari.me/courses/odoo-cicd-github-actions/11/) | [YouTube](https://youtu.be/5aTHr5xHfP4) | — |
 | 4 | [Odoo 20 على جهازك بأمر واحد مع Docker](https://havari.me/courses/odoo-cicd-github-actions/12/) | [YouTube](https://youtu.be/DBSpjBSb5r8) | [`lessons/04-first-container`](lessons/04-first-container/) |
@@ -67,7 +67,7 @@ cp -R odoo-cicd-github-actions/lessons/04-first-container/my-odoo-app ~/my-odoo-
 
 | # | Lesson | Video | Files |
 |---|---|---|---|
-| 1 | [A Disastrous Day in Odoo Without CI/CD](https://havari.me/en/courses/odoo-cicd-github-actions/09/) | [YouTube](https://youtu.be/aGscL_nRSSk) | — |
+| 1 | [A Disastrous Day in Odoo Without CI/CD](https://havari.me/en/courses/odoo-cicd-github-actions/9/) | [YouTube](https://youtu.be/aGscL_nRSSk) | — |
 | 2 | [The Big Picture: Three Places, Two Folders](https://havari.me/en/courses/odoo-cicd-github-actions/10/) | [YouTube](https://youtu.be/UdOHloXCuKg) | — |
 | 3 | [Al-Waha Trading: The Job You Will Deliver](https://havari.me/en/courses/odoo-cicd-github-actions/11/) | [YouTube](https://youtu.be/5aTHr5xHfP4) | — |
 | 4 | [Run Odoo 20 on Your Machine with Docker in One Command](https://havari.me/en/courses/odoo-cicd-github-actions/12/) | [YouTube](https://youtu.be/DBSpjBSb5r8) | [`lessons/04-first-container`](lessons/04-first-container/) |
