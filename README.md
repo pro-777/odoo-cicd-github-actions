@@ -4,7 +4,7 @@
 
 - الكورس على الموقع: https://havari.me/courses/odoo-cicd-github-actions/
 - مسرد المصطلحات: https://havari.me/courses/odoo-cicd-github-actions/glossary/
-- قائمة التشغيل على YouTube: https://www.youtube.com/@elhavary
+- القناة على YouTube: https://www.youtube.com/@elhavary
 
 **English below.**
 
