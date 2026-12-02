@@ -1,0 +1,16 @@
+
+[tool.black]
+line-length = 100
+
+[tool.pylint.'MESSAGES CONTROL']
+disable = [
+  "C0114",  # missing-module-docstring
+  "C0115",  # missing-class-docstring
+  "C0116",  # missing-function-docstring
+  "E0401",  # import-error: Odoo مش متسطّب في بيئة الأدوات؛ الـ imports بتتفحص جوه Odoo نفسه
+  "R0903",  # too-few-public-methods: الطبيعي في موديلات Odoo
+  "W0104",  # pointless-statement: الـ __manifest__.py عبارة عن dict لوحده، وده تصميم Odoo
+]
+
+[tool.pylint.FORMAT]
+max-line-length = 100

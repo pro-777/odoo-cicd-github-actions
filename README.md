@@ -30,12 +30,13 @@ cp -R odoo-cicd-github-actions/lessons/04-first-container/my-odoo-app ~/my-odoo-
 | 2 | [الصورة الكبيرة: 3 أماكن ومجلدين](https://havari.me/courses/odoo-cicd-github-actions/10/) | [YouTube](https://youtu.be/UdOHloXCuKg) | — |
 | 3 | [«الواحة للتجارة»: المهمة اللي هتسلّمها](https://havari.me/courses/odoo-cicd-github-actions/11/) | [YouTube](https://youtu.be/5aTHr5xHfP4) | — |
 | 4 | [Odoo 20 على جهازك بأمر واحد مع Docker](https://havari.me/courses/odoo-cicd-github-actions/12/) | [YouTube](https://youtu.be/DBSpjBSb5r8) | [`lessons/04-first-container`](lessons/04-first-container/) |
+| 5 | [نضّف الكود قبل الـ commit مع Black وPylint](https://havari.me/courses/odoo-cicd-github-actions/13/) | [YouTube](https://youtu.be/RQlhKGcPmy0) | [`lessons/05-code-quality`](lessons/05-code-quality/) |
 
 الدروس الجاية بتنزل واحد ورا التاني، وكل درس بيزوّد الفولدر بتاعه هنا.
 
 ## OdooSky
 
-الكورس متاح بدعم من [OdooSky](https://odoosky.cloud)، منصة الـ DevOps automation لـ Odoo اللي بنبنيها إحنا. لو جاي من الكورس ده، ليك فترة تجربة وسيرفر تجربة على حسابنا: https://havari.me/odoosky/
+الكورس متاح بدعم من [OdooSky](https://odoosky.cloud)، منصة الـ DevOps automation لـ Odoo من تطوير فريقنا. لو جاي من الكورس ده، ليك فترة تجربة وسيرفر تجربة على حسابنا: https://havari.me/odoosky/
 
 الكورس كامل بيتطبّق من غير المنصة.
 
@@ -71,11 +72,12 @@ cp -R odoo-cicd-github-actions/lessons/04-first-container/my-odoo-app ~/my-odoo-
 | 2 | [The Big Picture: Three Places, Two Folders](https://havari.me/en/courses/odoo-cicd-github-actions/10/) | [YouTube](https://youtu.be/UdOHloXCuKg) | — |
 | 3 | [Al-Waha Trading: The Job You Will Deliver](https://havari.me/en/courses/odoo-cicd-github-actions/11/) | [YouTube](https://youtu.be/5aTHr5xHfP4) | — |
 | 4 | [Run Odoo 20 on Your Machine with Docker in One Command](https://havari.me/en/courses/odoo-cicd-github-actions/12/) | [YouTube](https://youtu.be/DBSpjBSb5r8) | [`lessons/04-first-container`](lessons/04-first-container/) |
+| 5 | [Clean Code Before Every Commit: Black and Pylint](https://havari.me/en/courses/odoo-cicd-github-actions/13/) | [YouTube](https://youtu.be/RQlhKGcPmy0) | [`lessons/05-code-quality`](lessons/05-code-quality/) |
 
 New lessons come out one after another, and each one adds its folder here.
 
 ## OdooSky
 
-This course is made available with support from [OdooSky](https://odoosky.cloud), the DevOps automation platform for Odoo that we build. If you come from this course, you get a trial period and a trial server, on us: https://havari.me/en/odoosky/
+This course is made available with support from [OdooSky](https://odoosky.cloud), the DevOps automation platform for Odoo by our team. If you come from this course, you get a trial period and a trial server, on us: https://havari.me/en/odoosky/
 
 The whole course works without the platform.
