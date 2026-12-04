@@ -1,0 +1,30 @@
+# المرحلة 1: تشغيل Odoo محليًا بالصورة الرسمية + موديولنا مركّب من المجلد
+# docker compose -f docker-compose.local.yml up
+services:
+  odoo:
+    image: odoo:20.0            # الصورة الرسمية كما هي — لا Dockerfile بعد
+    container_name: odoo-local
+    ports:
+      - "8069:8069"
+    environment:
+      - HOST=db
+      - USER=odoo
+      - PASSWORD=odoo
+    depends_on:
+      - db
+    volumes:
+      - odoo_data:/var/lib/odoo
+      - ./odoo_addons:/mnt/extra-addons   # موديولاتنا تُركّب حيًّا
+
+  db:
+    image: postgres:16
+    environment:
+      - POSTGRES_DB=postgres
+      - POSTGRES_USER=odoo
+      - POSTGRES_PASSWORD=odoo
+    volumes:
+      - db_data:/var/lib/postgresql/data
+
+volumes:
+  odoo_data:
+  db_data:

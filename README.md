@@ -31,6 +31,7 @@ cp -R odoo-cicd-github-actions/lessons/04-first-container/my-odoo-app ~/my-odoo-
 | 3 | [«الواحة للتجارة»: المهمة اللي هتسلّمها](https://havari.me/courses/odoo-cicd-github-actions/11/) | [YouTube](https://youtu.be/5aTHr5xHfP4) | — |
 | 4 | [Odoo 20 على جهازك بأمر واحد مع Docker](https://havari.me/courses/odoo-cicd-github-actions/12/) | [YouTube](https://youtu.be/DBSpjBSb5r8) | [`lessons/04-first-container`](lessons/04-first-container/) |
 | 5 | [نضّف الكود قبل الـ commit مع Black وPylint](https://havari.me/courses/odoo-cicd-github-actions/13/) | [YouTube](https://youtu.be/RQlhKGcPmy0) | [`lessons/05-code-quality`](lessons/05-code-quality/) |
+| 6 | [أول workflow: GitHub Actions بيفحص كل push](https://havari.me/courses/odoo-cicd-github-actions/14/) | [YouTube](https://youtu.be/REE7jmTgw9E) | [`lessons/06-first-workflow`](lessons/06-first-workflow/) |
 
 الدروس الجاية بتنزل واحد ورا التاني، وكل درس بيزوّد الفولدر بتاعه هنا.
 
@@ -73,6 +74,7 @@ cp -R odoo-cicd-github-actions/lessons/04-first-container/my-odoo-app ~/my-odoo-
 | 3 | [Al-Waha Trading: The Job You Will Deliver](https://havari.me/en/courses/odoo-cicd-github-actions/11/) | [YouTube](https://youtu.be/5aTHr5xHfP4) | — |
 | 4 | [Run Odoo 20 on Your Machine with Docker in One Command](https://havari.me/en/courses/odoo-cicd-github-actions/12/) | [YouTube](https://youtu.be/DBSpjBSb5r8) | [`lessons/04-first-container`](lessons/04-first-container/) |
 | 5 | [Clean Code Before Every Commit: Black and Pylint](https://havari.me/en/courses/odoo-cicd-github-actions/13/) | [YouTube](https://youtu.be/RQlhKGcPmy0) | [`lessons/05-code-quality`](lessons/05-code-quality/) |
+| 6 | [First Workflow: GitHub Actions Checks Every Push](https://havari.me/en/courses/odoo-cicd-github-actions/14/) | [YouTube](https://youtu.be/REE7jmTgw9E) | [`lessons/06-first-workflow`](lessons/06-first-workflow/) |
 
 New lessons come out one after another, and each one adds its folder here.
 
