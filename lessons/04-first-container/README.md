@@ -8,10 +8,12 @@
 - `start.sh` و`stop.sh` و`check.sh`: تشغيل وإيقاف وفحص بأمر واحد.
 - `odoo_addons/my_module`: الموديول اللي بنسطّبه من Apps.
 
-الحاجة الوحيدة اللي محتاجها هي Docker (على Windows والـ Mac اسمه Docker Desktop، وعلى Linux اسمه Docker Engine).
+الحاجة الوحيدة اللي محتاجها هي Docker (على Windows والـ Mac اسمه Docker Desktop، وعلى Linux اسمه Docker Engine). الأوامر دي بتنزّل الـ repo في الـ home وبتنسخ `my-odoo-app` جنبه. ولو نزّلت الـ ZIP من زرار Code، الفولدر بيتفك باسم `odoo-cicd-github-actions-main`، فاكتب الاسم ده بدل `odoo-cicd-github-actions`.
 
 ```bash
-cp -R lessons/04-first-container/my-odoo-app ~/my-odoo-app
+cd ~
+git clone https://github.com/pro-777/odoo-cicd-github-actions.git
+cp -R odoo-cicd-github-actions/lessons/04-first-container/my-odoo-app ~/
 cd ~/my-odoo-app
 ./start.sh
 ```
@@ -32,10 +34,12 @@ The `my-odoo-app` folder has:
 - `start.sh`, `stop.sh` and `check.sh`: start, stop and check with one command.
 - `odoo_addons/my_module`: the module we install from Apps.
 
-The only thing you need is Docker (Docker Desktop on Windows and Mac, Docker Engine on Linux).
+The only thing you need is Docker (Docker Desktop on Windows and Mac, Docker Engine on Linux). These commands get the repo into your home folder and copy `my-odoo-app` next to it. If you downloaded the ZIP from the Code button, the folder unpacks as `odoo-cicd-github-actions-main`, so use that name instead of `odoo-cicd-github-actions`.
 
 ```bash
-cp -R lessons/04-first-container/my-odoo-app ~/my-odoo-app
+cd ~
+git clone https://github.com/pro-777/odoo-cicd-github-actions.git
+cp -R odoo-cicd-github-actions/lessons/04-first-container/my-odoo-app ~/
 cd ~/my-odoo-app
 ./start.sh
 ```

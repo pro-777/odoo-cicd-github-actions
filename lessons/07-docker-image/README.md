@@ -40,7 +40,7 @@ git push
 
 ---
 
-# Lesson 7: The Dockerfile: Your Project as One Piece
+# Lesson 7: The Dockerfile: The Project as One Piece
 
 - Video: https://youtu.be/TYMuzBWGp44
 - Lesson page: https://havari.me/en/courses/odoo-cicd-github-actions/15/

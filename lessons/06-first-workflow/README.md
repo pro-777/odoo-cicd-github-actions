@@ -16,7 +16,7 @@ ls my-odoo-app/.github/workflows
 
 لو نزّلت الـ ZIP، الفولدر بيتفك باسم `odoo-cicd-github-actions-main`، فاكتب الاسم ده في أول الأمر بدل `odoo-cicd-github-actions`.
 
-بعدين جوه `my-odoo-app`:
+قبل الـ push، اعمل repo فاضي على GitHub اسمه `odoo-app` (New repository، ومن غير README ولا .gitignore ولا license). وبعدين جوه `my-odoo-app`:
 
 ```bash
 cd my-odoo-app
@@ -46,7 +46,7 @@ ls my-odoo-app/.github/workflows
 
 If you downloaded the ZIP, it unzips as `odoo-cicd-github-actions-main`, so use that name at the start of the command instead of `odoo-cicd-github-actions`.
 
-Then, inside `my-odoo-app`:
+Before the push, create an empty repo on GitHub named `odoo-app` (New repository, with no README, .gitignore or license). Then, inside `my-odoo-app`:
 
 ```bash
 cd my-odoo-app
