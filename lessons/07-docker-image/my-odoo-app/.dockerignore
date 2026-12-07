@@ -1,0 +1,8 @@
+# ما بيتبعتش للـ Docker daemon وقت البناء
+.git
+.github
+.venv
+**/__pycache__
+**/*.pyc
+*.md
+.DS_Store

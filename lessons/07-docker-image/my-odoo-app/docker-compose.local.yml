@@ -1,0 +1,33 @@
+# بيبني الـ image من مجلدك ويشغلها مع قاعدة بيانات
+# docker compose -f docker-compose.local.yml up --build
+services:
+  odoo:
+    build:
+      context: .
+      dockerfile: docker/Dockerfile
+    container_name: odoo-local
+    ports:
+      - "8069:8069"
+    environment:
+      - HOST=db
+      - USER=odoo
+      - PASSWORD=odoo
+    depends_on:
+      - db
+    volumes:
+      - odoo_data:/var/lib/odoo
+      # تعديل الموديول بيبان من غير build جديد
+      - ./odoo_addons:/opt/odoo_addons
+
+  db:
+    image: postgres:16
+    environment:
+      - POSTGRES_DB=postgres
+      - POSTGRES_USER=odoo
+      - POSTGRES_PASSWORD=odoo
+    volumes:
+      - db_data:/var/lib/postgresql/data
+
+volumes:
+  odoo_data:
+  db_data:
